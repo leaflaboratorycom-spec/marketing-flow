@@ -1,0 +1,61 @@
+:root {
+  --bg: #e8eef5;
+  --bg-panel: #f7f9fc;
+  --ink: #152033;
+  --muted: #5a6b82;
+  --line: #c5d0e0;
+  --brand: #1a3a6b;
+  --brand-deep: #0f2748;
+  --accent: #0d7a6f;
+  --accent-soft: #d8f0ed;
+  --warn: #b45309;
+  --warn-soft: #fff1e0;
+  --danger: #b42318;
+  --danger-soft: #fde8e6;
+  --ok: #067a46;
+  --ok-soft: #e3f6ec;
+  --log: #0b1220;
+  --shadow: 0 1px 0 rgba(15, 39, 72, 0.06), 0 8px 24px rgba(15, 39, 72, 0.06);
+  --radius: 10px;
+  --font: 'IBM Plex Sans JP', sans-serif;
+  --mono: 'IBM Plex Mono', ui-monospace, monospace;
+  color: var(--ink);
+  background: var(--bg);
+  font-family: var(--font);
+  line-height: 1.55;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  min-height: 100%;
+}
+
+body {
+  min-width: 320px;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+#root {
+  min-height: 100vh;
+}
